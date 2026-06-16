@@ -1,0 +1,17 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Multisim and local backup artifacts
+*.ms14.autosave
+*.ms14.bak
+*.bak
+*.tmp
+*.log
+
+# Generated exports
+exports/
+simulation-results/
